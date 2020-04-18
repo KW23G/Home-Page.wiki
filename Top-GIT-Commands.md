@@ -14,7 +14,10 @@
 * `git push -u [remote-name] master`: look at '4. Pushing, Pulling'
 
 ## 2. Branches:
-blablabla
+* When you create a new Repository, there is always one branch called 'master'
+* `git branch`: get a list of all branches (there's a star in front of the current branch)
+* `git branch [new-branch-name]`: create new branch
+* `git checkout [branch-name]`: change current branch to [branch-name]
 
 ## 3. Staging, committing:
 blablabla
