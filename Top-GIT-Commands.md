@@ -17,6 +17,6 @@ Branches:
 blablabla
 
 Staging, committing, pushing:
-blablabla **rdgvi**
+blablabla
 
 
