@@ -1,41 +1,22 @@
-The most important git commands (for Sven):
+# The most important GIT commands in the terminal:
 
-You can also see many of these commands on the page of an empty  Repository on github.
+Some important information about git and github:
+blablabla
 
-#########
+Creating a new Repository:
+* `**mkdir [project-name]**`: make the project directory on your computer
+* `**cd [project-name]**`, `**git init**`: initialize your directory as a git-repository
+* `**touch README.md**`: create a README file (and edit it)
+* `**git add [file-name]**`: add the file in your directory (so that you can commit changes in them)
+* `**git stage [file-name]**`: stage the file, so that you can commit its changes
+* `**git commit -m "[commit-message]"**`: commit the staged changes
+* `**git remote add [remote-name; usually 'origin'] [Repo-url; something like 'https://github.com/[username]/[repo-name].git']**`: create a remote called [remote-name] (for that you have to create a Repository on GitHub first)
+* `**git push -u [remote-name] master**`: push to remote (in branch 'master')
 
-Section 1: Creating a new Repo (I prefer using the second way, althought the first way is easier)
+Branches:
+blablabla
 
-Way 1:
+Staging, committing, pushing:
+blablabla
 
--create a new Repository on github
 
--clone the Repository like this: 'git clone [repo-url]'
-
--do something
-
--push your commits like this: 'git push' (Here you don't need to specify the location, that automatically happens when you're cloning the Repo)
-
-#####
-
-Way 2:
-
--create a new Repository on github
-
--create the project directory on your computer (not cloning, just 'mkdir [repo-name]')
-
--do 'git init' and 'git add .' in your project-directory
-
--do something
-
--to push your project to github, use the following commands: 'git remote add origin [repo-url]' and 'git push -u origin master'
-
-#########
-
-Section 2: Changes / commits (after you have done section 1 !)
-
--before committing, you have to stage what you want to commit: You can stage everything or just a file: 'git stage .' / 'git stage README.md'
-
--to create a commit with the staged content, say 'git commit -m "[commit-message]" '
-
--to push it, you can just say 'git push' because git already knows the location from section 1
